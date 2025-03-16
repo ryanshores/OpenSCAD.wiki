@@ -38,4 +38,5 @@ blind_aligner(blind_h, blind_d, part_w, wall_d, alignment_h);
 ```
 
 **Result**:
+
 [[https://github.com/ryanshores/OpenSCAD/blob/main/blind-aligner/blind-aligner.png|Preview of the blind aligner]]
