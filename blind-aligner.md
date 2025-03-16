@@ -38,4 +38,4 @@ blind_aligner(blind_h, blind_d, part_w, wall_d, alignment_h);
 ```
 
 **Result**:
-[[/images/blind-aligner.png|Preview of the blind aligner]]
+[[https://github.com/username/repository/blob/main/images/blind-aligner.png|Preview of the blind aligner]]
