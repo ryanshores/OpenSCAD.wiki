@@ -41,4 +41,4 @@ tank_light_holder(light_dims, tank_dims, wall_thickness);
 
 **Result**:
 
-[[https://github.com/ryanshores/OpenSCAD/blob/main/blind-aligner/tank-light-holder.png|Preview of the tank light holder]]
+[[https://github.com/ryanshores/OpenSCAD/blob/main/tank-light-holder/tank-light-holder.png|Preview of the tank light holder]]
