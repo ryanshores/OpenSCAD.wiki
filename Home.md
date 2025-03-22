@@ -1,5 +1,13 @@
 Welcome to the OpenSCAD wiki!
 
+# Getting started
+install freecad
+
+```bash
+# Put the folder onto your path
+echo 'export PATH=$PATH:$HOME/Documents/openscad' >> ~/.bashrc
+```
+
 ## New Part
 1. Create new folder with model name
 `/OpenSCAD/part-name`
